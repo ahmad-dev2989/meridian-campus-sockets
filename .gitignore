@@ -1,0 +1,10 @@
+# Compiled binaries and object files
+bin/
+*.o
+*.out
+
+# Generated logs (remove from .gitignore if you want to commit specific logs)
+logs/*.log
+
+# Course manual PDF
+CN_Lab_Final_Project.pdf
